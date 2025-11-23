@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SocialApp Signup</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-gradient-to-b from-gray-100 to-gray-50 flex items-center justify-center min-h-screen p-4">
+  <div class="bg-white p-10 rounded-3xl w-full max-w-lg shadow-2xl border border-gray-200">
+    <h1 class="text-4xl font-extrabold mb-8 text-blue-600 text-center tracking-wide">
+      SocialApp Signup
+    </h1>
+
+    <form class="space-y-5">
+      <!-- Full Name -->
+      <input
+        id="s_name"
+        type="text"
+        placeholder="Full Name"
+        class="w-full p-4 rounded-xl bg-gray-50 border border-gray-300 text-gray-700 placeholder-gray-400 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-200"
+      />
+
+      <!-- Email -->
+      <input
+        id="s_email"
+        type="email"
+        placeholder="Email"
+        class="w-full p-4 rounded-xl bg-gray-50 border border-gray-300 text-gray-700 placeholder-gray-400 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-200"
+      />
+
+      <!-- Password -->
+      <input
+        id="s_pass"
+        type="password"
+        placeholder="Password"
+        class="w-full p-4 rounded-xl bg-gray-50 border border-gray-300 text-gray-700 placeholder-gray-400 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-200"
+      />
+
+      <!-- Gender & DOB -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <select
+          id="s_gender"
+          class="w-full p-4 rounded-xl bg-gray-50 border border-gray-300 text-gray-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-200 appearance-none"
+        >
+          <option value="" disabled selected>Select Gender</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <input
+          id="s_dob"
+          type="date"
+          class="w-full p-4 rounded-xl bg-gray-50 border border-gray-300 text-gray-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition duration-200"
+        />
+      </div>
+
+      <!-- Signup Button -->
+      <button
+        type="button"
+        onclick="signup()"
+        class="w-full py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg hover:bg-blue-700 hover:shadow-xl transform hover:scale-105 transition duration-200"
+      >
+        Create Account
+      </button>
+    </form>
+
+    <p class="text-center mt-6 text-gray-600 text-sm">
+      Already have an account?
+      <a
+        href="./login/login.html"
+        class="text-blue-600 hover:text-blue-800 font-medium underline transition duration-150"
+      >Login</a>
+    </p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
